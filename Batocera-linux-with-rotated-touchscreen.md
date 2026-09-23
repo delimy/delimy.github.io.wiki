@@ -49,3 +49,5 @@ chmod a+x /userdata/system/services/touchscreen
 3. Enable this user service. This can be done from UI menu: Main Menu > Service > TOUCHSCREEN. Toggle it on.
 
 Now your touchscreen input coordinates should match the video output.
+
+A new Batocera issue is filed [here](https://github.com/batocera-linux/batocera.linux/issues/16590).
